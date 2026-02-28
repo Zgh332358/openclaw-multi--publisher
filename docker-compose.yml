@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  publisher:
+    build: .
+    container_name: openclaw-publisher
+    restart: unless-stopped
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./content:/app/content:ro
+      - ./logs:/app/logs
+    environment:
+      - NODE_ENV=production
+      - DEBUG=publisher:*
+    command: ["node", "dist/index.js", "publish", "-i", "/app/content/article.md", "--platforms", "all"]

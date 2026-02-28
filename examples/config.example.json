@@ -1,0 +1,18 @@
+{
+  "zhihu": {
+    "apiKey": "YOUR_ZHIHU_API_KEY",
+    "baseUrl": "https://api.zhihu.com",
+    "columnId": "YOUR_COLUMN_ID"
+  },
+  "xiaohongshu": {
+    "sessionId": "YOUR_XHS_SESSION_ID",
+    "userId": "YOUR_USER_ID",
+    "baseUrl": "https://www.xiaohongshu.com",
+    "useBrowser": false
+  },
+  "wechat": {
+    "appId": "YOUR_WECHAT_APP_ID",
+    "appSecret": "YOUR_WECHAT_APP_SECRET",
+    "baseUrl": "https://api.weixin.qq.com"
+  }
+}
